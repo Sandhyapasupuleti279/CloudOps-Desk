@@ -140,7 +140,20 @@ The frontend and backend are deployed using Render, with MongoDB Atlas as the da
 
 ## Screenshots
 
-Application screenshots of the Dashboard and Incident Management pages are included in the project repository.
+### 1. Dashboard
+![CloudOps Desk Dashboard](dashboard.png)
+
+### 2. Incident Management
+![Incident Management](incidents.png)
+
+### 3. Create New Incident
+![Create Incident](create-incident.png)
+
+### 4. Search Incidents
+![Search Incident](search-incident.png)
+
+### 5. Incident Status Management
+![Incident Status](status-filter.png.png)
 
 ## AI Development Experience – Code0
 
