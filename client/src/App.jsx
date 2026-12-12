@@ -179,7 +179,7 @@ function App() {
             className={page === 'Incidents' ? 'nav-item active' : 'nav-item'}
             onClick={() => setPage('Incidents')}
           >
-            <span>◉</span> Incidents <b>{openCount}</b>
+           <span>◉</span> Incidents <b>{incidents.length}</b>
           </button>
 
           <button
