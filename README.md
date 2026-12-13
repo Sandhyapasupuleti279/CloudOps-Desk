@@ -153,7 +153,7 @@ The frontend and backend are deployed using Render, with MongoDB Atlas as the da
 ![Search Incident](search-incident.png)
 
 ### 5. Incident Status Management
-![Incident Status](status-filter.png.png)
+![Incident Status](status-filter.png)
 
 
 ## AI Development Experience – Code0
