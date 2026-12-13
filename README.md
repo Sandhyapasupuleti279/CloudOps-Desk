@@ -155,6 +155,7 @@ The frontend and backend are deployed using Render, with MongoDB Atlas as the da
 ### 5. Incident Status Management
 ![Incident Status](status-filter.png.png)
 
+
 ## AI Development Experience – Code0
 
 The Code0 VS Code extension was used during the development of CloudOps Desk to assist with application understanding, code development, API integration and debugging.
